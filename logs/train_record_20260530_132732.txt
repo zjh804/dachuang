@@ -1,0 +1,245 @@
+2026-05-30 13:27:32 - INFO - train_joint.py:503 - ============================================================
+============================================================
+2026-05-30 13:27:32 - INFO - train_joint.py:503 - 🚀 双阶段联合修复网络训练启动
+🚀 双阶段联合修复网络训练启动
+2026-05-30 13:27:32 - INFO - train_joint.py:503 - 🖥️  训练设备: cpu
+🖥️  训练设备: cpu
+2026-05-30 13:27:32 - INFO - train_joint.py:503 - 📂 训练数据路径: E:\OldPhotoRestoration_GAN\data\inputs_processed
+📂 训练数据路径: E:\OldPhotoRestoration_GAN\data\inputs_processed
+2026-05-30 13:27:32 - INFO - train_joint.py:503 - 💾 模型保存路径: E:\OldPhotoRestoration_GAN\weights\joint_model.pth
+💾 模型保存路径: E:\OldPhotoRestoration_GAN\weights\joint_model.pth
+2026-05-30 13:27:32 - INFO - train_joint.py:503 - ⚙️  训练超参数 | 批次大小: 1 | 轮数: 35 | 学习率: 0.0001 | 图像尺寸: 512
+⚙️  训练超参数 | 批次大小: 1 | 轮数: 35 | 学习率: 0.0001 | 图像尺寸: 512
+2026-05-30 13:27:32 - INFO - train_joint.py:503 - 📏 梯度裁剪阈值: 1.0 | 早停耐心值: 10
+📏 梯度裁剪阈值: 1.0 | 早停耐心值: 10
+2026-05-30 13:27:32 - INFO - train_joint.py:503 - ============================================================
+============================================================
+2026-05-30 13:27:32 - WARNING - train_joint.py:520 - ⚠️ CUDA不可用，使用CPU训练（训练速度会显著变慢）
+[WARNING] ⚠️ CUDA不可用，使用CPU训练（训练速度会显著变慢）
+2026-05-30 13:27:32 - INFO - train_joint.py:532 - ✅ 数据预处理管道初始化完成
+✅ 数据预处理管道初始化完成
+2026-05-30 13:27:32 - INFO - train_joint.py:537 - 数据集分割完成 | 训练集: 368 | 验证集: 93
+数据集分割完成 | 训练集: 368 | 验证集: 93
+2026-05-30 13:27:32 - INFO - train_joint.py:241 - 数据集初始化完成：共加载 368 张有效图像
+2026-05-30 13:27:32 - INFO - train_joint.py:241 - 数据集初始化完成：共加载 93 张有效图像
+2026-05-30 13:27:32 - INFO - train_joint.py:555 - ✅ 数据加载器初始化完成 | 训练集: 368 (368 batches) | 验证集: 93 (93 batches) | 工作线程数: 0
+✅ 数据加载器初始化完成 | 训练集: 368 (368 batches) | 验证集: 93 (93 batches) | 工作线程数: 0
+2026-05-30 13:27:32 - INFO - train_joint.py:583 - ✅ 模型初始化完成
+✅ 模型初始化完成
+2026-05-30 13:27:32 - INFO - train_joint.py:588 - 📊 模型参数统计 | 总参数: 3.93M | 可训练参数: 3.93M
+📊 模型参数统计 | 总参数: 3.93M | 可训练参数: 3.93M
+2026-05-30 13:27:36 - INFO - train_joint.py:613 - ✅ 损失函数、优化器和学习率调度器初始化完成
+✅ 损失函数、优化器和学习率调度器初始化完成
+2026-05-30 13:27:36 - WARNING - train_joint.py:666 - ⚠️ 加载 checkpoint 失败（可能是模型架构变更导致），将从随机初始化开始训练
+2026-05-30 13:27:36 - DEBUG - train_joint.py:667 -   原因: Error(s) in loading state_dict for JointRestorationNet:
+	Missing key(s) in state_dict: "degradation_detector.enc3.weight", "degradation_detector.enc3.bias", "degradation_detector.cbam3.mlp.0.weight", "degradation_detector.cbam3.mlp.0.bias", "degradation_detector.cbam3.mlp.2.weight", "degradation_detector.cbam3.mlp.2.bias", "degradation_detector.cbam3.conv.weight", "degradation_detector.enc4.weight", "degradation_detector.enc4.bias", "degradation_detector.bn4.weight", "degradation_detector.bn4.bias", "degradation_detector.bn4.running_mean", "degradation_detector.bn4.running_var", "degradation_detector.cbam4.mlp.0.weight", "degradation_detector.cbam4.mlp.0.bias", "degradation_detector.cbam4.mlp.2.weight", "degradation_detector.cbam4.mlp.2.bias", "degradation_detector.cbam4.conv.weight", "degradation_detector.up4.weight", "degradation_detector.up4.bias", "degradation_detector.dec4.weight", "degradation_detector.dec4.bias", "degradation_detector.bn5.weight", "degradation_detector.bn5.bias", "degradation_detector.bn5.running_mean", "degradation_detector.bn5.running_var", "degradation_detector.up3.weight", "degradation_detector.up3.bias", "degradation_detector.dec3.weight", "degradation_detector.dec3.bias", "degradation_detector.bn6.weight", "degradation_detector.bn6.bias", "degradation_detector.bn6.running_mean", "degradation_detector.bn6.running_var", "degradation_detector.bn7.weight", "degradation_detector.bn7.bias", "degradation_detector.bn7.running_mean", "degradation_detector.bn7.running_var", "degradation_detector.final.weight", "degradation_detector.final.bias", "restorer.body.6.weight", "restorer.body.6.bias", "restorer.body.8.weight", "restorer.body.8.bias". 
+	Unexpected key(s) in state_dict: "degradation_detector.up1.weight", "degradation_detector.up1.bias", "degradation_detector.dec1.weight", "degradation_detector.dec1.bias". 
+	size mismatch for degradation_detector.bn3.weight: copying a param with shape torch.Size([64]) from checkpoint, the shape in current model is torch.Size([256]).
+	size mismatch for degradation_detector.bn3.bias: copying a param with shape torch.Size([64]) from checkpoint, the shape in current model is torch.Size([256]).
+	size mismatch for degradation_detector.bn3.running_mean: copying a param with shape torch.Size([64]) from checkpoint, the shape in current model is torch.Size([256]).
+	size mismatch for degradation_detector.bn3.running_var: copying a param with shape torch.Size([64]) from checkpoint, the shape in current model is torch.Size([256]).
+	size mismatch for degradation_detector.up2.weight: copying a param with shape torch.Size([32, 64, 3, 3]) from checkpoint, the shape in current model is torch.Size([128, 64, 2, 2]).
+	size mismatch for degradation_detector.up2.bias: copying a param with shape torch.Size([32]) from checkpoint, the shape in current model is torch.Size([64]).
+	size mismatch for degradation_detector.dec2.weight: copying a param with shape torch.Size([1, 32, 3, 3]) from checkpoint, the shape in current model is torch.Size([64, 128, 3, 3]).
+	size mismatch for degradation_detector.dec2.bias: copying a param with shape torch.Size([1]) from checkpoint, the shape in current model is torch.Size([64]).
+	size mismatch for restorer.body.4.weight: copying a param with shape torch.Size([3, 64, 3, 3]) from checkpoint, the shape in current model is torch.Size([64, 64, 3, 3]).
+	size mismatch for restorer.body.4.bias: copying a param with shape torch.Size([3]) from checkpoint, the shape in current model is torch.Size([64]).
+[WARNING] 加载 checkpoint 失败，从头开始训练: Error(s) in loading state_dict for JointRestorationNet:
+	Missing key(s) in state_dict: "degradation_detector.enc3.weight", "degradation_detector.enc3.bias", "degradation_detector.cbam3.mlp.0.weight", "degradation_detector.cbam3.mlp.0.bias", "degradation_detector.cbam3.mlp.2.weight", "degradation_detector.cbam3.mlp.2.bias", "degradation_detector.cbam3.conv.weight", "degradation_detector.enc4.weight", "degradation_detector.enc4.bias", "degradation_detector.bn4.weight", "degradation_detector.bn4.bias", "degradation_detector.bn4.running_mean", "degradation_detector.bn4.running_var", "degradation_detector.cbam4.mlp.0.weight", "degradation_detector.cbam4.mlp.0.bias", "degradation_detector.cbam4.mlp.2.weight", "degradation_detector.cbam4.mlp.2.bias", "degradation_detector.cbam4.conv.weight", "degradation_detector.up4.weight", "degradation_detector.up4.bias", "degradation_detector.dec4.weight", "degradation_detector.dec4.bias", "degradation_detector.bn5.weight", "degradation_detector.bn5.bias", "degradation_detector.bn5.running_mean", "degradation_detector.bn5.running_var", "degradation_detector.up3.weight", "degradation_detector.up3.bias", "degradation_detector.dec3.weight", "degradation_detector.dec3.bias", "degradation_detector.bn6.weight", "degradation_detector.bn6.bias", "degradation_detector.bn6.running_mean", "degradation_detector.bn6.running_var", "degradation_detector.bn7.weight", "degradation_detector.bn7.bias", "degradation_detector.bn7.running_mean", "degradation_detector.bn7.running_var", "degradation_detector.final.weight", "degradation_detector.final.bias", "restorer.body.6.weight", "restorer.body.6.bias", "restorer.body.8.weight", "restorer.body.8.bias". 
+	Unexpected key(s) in state_dict: "degradation_detector.up1.weight", "degradation_detector.up1.bias", "degradation_detector.dec1.weight", "degradation_detector.dec1.bias". 
+	size mismatch for degradation_detector.bn3.weight: copying a param with shape torch.Size([64]) from checkpoint, the shape in current model is torch.Size([256]).
+	size mismatch for degradation_detector.bn3.bias: copying a param with shape torch.Size([64]) from checkpoint, the shape in current model is torch.Size([256]).
+	size mismatch for degradation_detector.bn3.running_mean: copying a param with shape torch.Size([64]) from checkpoint, the shape in current model is torch.Size([256]).
+	size mismatch for degradation_detector.bn3.running_var: copying a param with shape torch.Size([64]) from checkpoint, the shape in current model is torch.Size([256]).
+	size mismatch for degradation_detector.up2.weight: copying a param with shape torch.Size([32, 64, 3, 3]) from checkpoint, the shape in current model is torch.Size([128, 64, 2, 2]).
+	size mismatch for degradation_detector.up2.bias: copying a param with shape torch.Size([32]) from checkpoint, the shape in current model is torch.Size([64]).
+	size mismatch for degradation_detector.dec2.weight: copying a param with shape torch.Size([1, 32, 3, 3]) from checkpoint, the shape in current model is torch.Size([64, 128, 3, 3]).
+	size mismatch for degradation_detector.dec2.bias: copying a param with shape torch.Size([1]) from checkpoint, the shape in current model is torch.Size([64]).
+	size mismatch for restorer.body.4.weight: copying a param with shape torch.Size([3, 64, 3, 3]) from checkpoint, the shape in current model is torch.Size([64, 64, 3, 3]).
+	size mismatch for restorer.body.4.bias: copying a param with shape torch.Size([3]) from checkpoint, the shape in current model is torch.Size([64]).
+2026-05-30 13:27:36 - INFO - train_joint.py:357 - 开始训练轮次 1/35 | 设备: cpu
+
+================================================== 训练轮次 1/35 开始 ==================================================
+2026-05-30 13:27:36 - DEBUG - train_joint.py:291 - 成功加载并处理图像：431.png | 尺寸: torch.Size([3, 512, 512])
+轮次 1 批次 1/368 | 进度 0.3% | 总损失: 1.6467 | 纹理损失: 0.0092 | 批次耗时: 11.20s
+2026-05-30 13:27:47 - DEBUG - train_joint.py:291 - 成功加载并处理图像：219.png | 尺寸: torch.Size([3, 512, 512])
+轮次 1 批次 2/368 | 进度 0.5% | 总损失: 1.1010 | 纹理损失: 0.0075 | 批次耗时: 10.84s
+2026-05-30 13:27:58 - DEBUG - train_joint.py:291 - 成功加载并处理图像：363.png | 尺寸: torch.Size([3, 512, 512])
+轮次 1 批次 3/368 | 进度 0.8% | 总损失: 1.3086 | 纹理损失: 0.0100 | 批次耗时: 10.30s
+2026-05-30 13:28:09 - DEBUG - train_joint.py:291 - 成功加载并处理图像：110.png | 尺寸: torch.Size([3, 512, 512])
+轮次 1 批次 4/368 | 进度 1.1% | 总损失: 1.0439 | 纹理损失: 0.0108 | 批次耗时: 10.66s
+2026-05-30 13:28:19 - DEBUG - train_joint.py:291 - 成功加载并处理图像：035.png | 尺寸: torch.Size([3, 512, 512])
+轮次 1 批次 5/368 | 进度 1.4% | 总损失: 0.9882 | 纹理损失: 0.0039 | 批次耗时: 10.51s
+2026-05-30 13:28:30 - DEBUG - train_joint.py:291 - 成功加载并处理图像：237.png | 尺寸: torch.Size([3, 512, 512])
+轮次 1 批次 6/368 | 进度 1.6% | 总损失: 1.2777 | 纹理损失: 0.0102 | 批次耗时: 10.29s
+2026-05-30 13:28:40 - DEBUG - train_joint.py:291 - 成功加载并处理图像：047.png | 尺寸: torch.Size([3, 512, 512])
+轮次 1 批次 7/368 | 进度 1.9% | 总损失: 1.1678 | 纹理损失: 0.0085 | 批次耗时: 10.25s
+2026-05-30 13:28:50 - DEBUG - train_joint.py:291 - 成功加载并处理图像：206.png | 尺寸: torch.Size([3, 512, 512])
+轮次 1 批次 8/368 | 进度 2.2% | 总损失: 1.0204 | 纹理损失: 0.0049 | 批次耗时: 10.45s
+2026-05-30 13:29:01 - DEBUG - train_joint.py:291 - 成功加载并处理图像：349.png | 尺寸: torch.Size([3, 512, 512])
+轮次 1 批次 9/368 | 进度 2.4% | 总损失: 0.9012 | 纹理损失: 0.0065 | 批次耗时: 10.37s
+2026-05-30 13:29:11 - DEBUG - train_joint.py:291 - 成功加载并处理图像：200.png | 尺寸: torch.Size([3, 512, 512])
+轮次 1 批次 10/368 | 进度 2.7% | 总损失: 1.1175 | 纹理损失: 0.0073 | 批次耗时: 11.39s
+2026-05-30 13:29:23 - DEBUG - train_joint.py:291 - 成功加载并处理图像：356.png | 尺寸: torch.Size([3, 512, 512])
+轮次 1 批次 11/368 | 进度 3.0% | 总损失: 0.9229 | 纹理损失: 0.0068 | 批次耗时: 12.05s
+2026-05-30 13:29:35 - DEBUG - train_joint.py:291 - 成功加载并处理图像：368.png | 尺寸: torch.Size([3, 512, 512])
+轮次 1 批次 12/368 | 进度 3.3% | 总损失: 0.7759 | 纹理损失: 0.0072 | 批次耗时: 14.55s
+2026-05-30 13:29:50 - DEBUG - train_joint.py:291 - 成功加载并处理图像：105.png | 尺寸: torch.Size([3, 512, 512])
+轮次 1 批次 13/368 | 进度 3.5% | 总损失: 0.8962 | 纹理损失: 0.0040 | 批次耗时: 13.69s
+2026-05-30 13:30:03 - DEBUG - train_joint.py:291 - 成功加载并处理图像：038.png | 尺寸: torch.Size([3, 512, 512])
+轮次 1 批次 14/368 | 进度 3.8% | 总损失: 1.0702 | 纹理损失: 0.0191 | 批次耗时: 12.40s
+2026-05-30 13:30:16 - DEBUG - train_joint.py:291 - 成功加载并处理图像：085.png | 尺寸: torch.Size([3, 512, 512])
+轮次 1 批次 15/368 | 进度 4.1% | 总损失: 1.1851 | 纹理损失: 0.0082 | 批次耗时: 12.55s
+2026-05-30 13:30:28 - DEBUG - train_joint.py:291 - 成功加载并处理图像：011.png | 尺寸: torch.Size([3, 512, 512])
+轮次 1 批次 16/368 | 进度 4.3% | 总损失: 1.0853 | 纹理损失: 0.0129 | 批次耗时: 13.18s
+2026-05-30 13:30:42 - DEBUG - train_joint.py:291 - 成功加载并处理图像：382.png | 尺寸: torch.Size([3, 512, 512])
+轮次 1 批次 17/368 | 进度 4.6% | 总损失: 0.5687 | 纹理损失: 0.0055 | 批次耗时: 10.24s
+2026-05-30 13:30:52 - DEBUG - train_joint.py:291 - 成功加载并处理图像：239.png | 尺寸: torch.Size([3, 512, 512])
+轮次 1 批次 18/368 | 进度 4.9% | 总损失: 0.9427 | 纹理损失: 0.0104 | 批次耗时: 10.48s
+2026-05-30 13:31:02 - DEBUG - train_joint.py:291 - 成功加载并处理图像：026.png | 尺寸: torch.Size([3, 512, 512])
+轮次 1 批次 19/368 | 进度 5.2% | 总损失: 0.8575 | 纹理损失: 0.0069 | 批次耗时: 10.29s
+2026-05-30 13:31:13 - DEBUG - train_joint.py:291 - 成功加载并处理图像：009.png | 尺寸: torch.Size([3, 512, 512])
+轮次 1 批次 20/368 | 进度 5.4% | 总损失: 0.7312 | 纹理损失: 0.0067 | 批次耗时: 10.50s
+2026-05-30 13:31:23 - DEBUG - train_joint.py:291 - 成功加载并处理图像：294.png | 尺寸: torch.Size([3, 512, 512])
+轮次 1 批次 21/368 | 进度 5.7% | 总损失: 0.8397 | 纹理损失: 0.0075 | 批次耗时: 10.70s
+2026-05-30 13:31:34 - DEBUG - train_joint.py:291 - 成功加载并处理图像：371.png | 尺寸: torch.Size([3, 512, 512])
+轮次 1 批次 22/368 | 进度 6.0% | 总损失: 1.1280 | 纹理损失: 0.0133 | 批次耗时: 10.60s
+2026-05-30 13:31:45 - DEBUG - train_joint.py:291 - 成功加载并处理图像：385.png | 尺寸: torch.Size([3, 512, 512])
+轮次 1 批次 23/368 | 进度 6.2% | 总损失: 0.8730 | 纹理损失: 0.0043 | 批次耗时: 10.55s
+2026-05-30 13:31:55 - DEBUG - train_joint.py:291 - 成功加载并处理图像：392.png | 尺寸: torch.Size([3, 512, 512])
+轮次 1 批次 24/368 | 进度 6.5% | 总损失: 0.9206 | 纹理损失: 0.0169 | 批次耗时: 10.83s
+2026-05-30 13:32:06 - DEBUG - train_joint.py:291 - 成功加载并处理图像：155.png | 尺寸: torch.Size([3, 512, 512])
+轮次 1 批次 25/368 | 进度 6.8% | 总损失: 1.2813 | 纹理损失: 0.0073 | 批次耗时: 10.30s
+2026-05-30 13:32:17 - DEBUG - train_joint.py:291 - 成功加载并处理图像：025.png | 尺寸: torch.Size([3, 512, 512])
+轮次 1 批次 26/368 | 进度 7.1% | 总损失: 0.8149 | 纹理损失: 0.0073 | 批次耗时: 10.58s
+2026-05-30 13:32:27 - DEBUG - train_joint.py:291 - 成功加载并处理图像：295.png | 尺寸: torch.Size([3, 512, 512])
+轮次 1 批次 27/368 | 进度 7.3% | 总损失: 0.6248 | 纹理损失: 0.0042 | 批次耗时: 10.24s
+2026-05-30 13:32:37 - DEBUG - train_joint.py:291 - 成功加载并处理图像：031.png | 尺寸: torch.Size([3, 512, 512])
+轮次 1 批次 28/368 | 进度 7.6% | 总损失: 0.6364 | 纹理损失: 0.0043 | 批次耗时: 10.74s
+2026-05-30 13:32:48 - DEBUG - train_joint.py:291 - 成功加载并处理图像：315.png | 尺寸: torch.Size([3, 512, 512])
+轮次 1 批次 29/368 | 进度 7.9% | 总损失: 0.7507 | 纹理损失: 0.0084 | 批次耗时: 10.43s
+2026-05-30 13:32:59 - DEBUG - train_joint.py:291 - 成功加载并处理图像：246.png | 尺寸: torch.Size([3, 512, 512])
+轮次 1 批次 30/368 | 进度 8.2% | 总损失: 0.7424 | 纹理损失: 0.0085 | 批次耗时: 10.38s
+2026-05-30 13:33:09 - DEBUG - train_joint.py:291 - 成功加载并处理图像：353.png | 尺寸: torch.Size([3, 512, 512])
+轮次 1 批次 31/368 | 进度 8.4% | 总损失: 0.4734 | 纹理损失: 0.0041 | 批次耗时: 10.31s
+2026-05-30 13:33:19 - DEBUG - train_joint.py:291 - 成功加载并处理图像：459.png | 尺寸: torch.Size([3, 512, 512])
+轮次 1 批次 32/368 | 进度 8.7% | 总损失: 0.7990 | 纹理损失: 0.0253 | 批次耗时: 11.10s
+2026-05-30 13:33:31 - DEBUG - train_joint.py:291 - 成功加载并处理图像：401.png | 尺寸: torch.Size([3, 512, 512])
+轮次 1 批次 33/368 | 进度 9.0% | 总损失: 0.8765 | 纹理损失: 0.0083 | 批次耗时: 10.79s
+2026-05-30 13:33:41 - DEBUG - train_joint.py:291 - 成功加载并处理图像：212.png | 尺寸: torch.Size([3, 512, 512])
+轮次 1 批次 34/368 | 进度 9.2% | 总损失: 0.5620 | 纹理损失: 0.0068 | 批次耗时: 12.13s
+2026-05-30 13:33:54 - DEBUG - train_joint.py:291 - 成功加载并处理图像：285.png | 尺寸: torch.Size([3, 512, 512])
+轮次 1 批次 35/368 | 进度 9.5% | 总损失: 0.7536 | 纹理损失: 0.0132 | 批次耗时: 11.35s
+2026-05-30 13:34:05 - DEBUG - train_joint.py:291 - 成功加载并处理图像：075.png | 尺寸: torch.Size([3, 512, 512])
+轮次 1 批次 36/368 | 进度 9.8% | 总损失: 0.8327 | 纹理损失: 0.0164 | 批次耗时: 11.09s
+2026-05-30 13:34:16 - DEBUG - train_joint.py:291 - 成功加载并处理图像：216.png | 尺寸: torch.Size([3, 512, 512])
+轮次 1 批次 37/368 | 进度 10.1% | 总损失: 0.6122 | 纹理损失: 0.0073 | 批次耗时: 12.18s
+2026-05-30 13:34:28 - DEBUG - train_joint.py:291 - 成功加载并处理图像：338.png | 尺寸: torch.Size([3, 512, 512])
+轮次 1 批次 38/368 | 进度 10.3% | 总损失: 0.7560 | 纹理损失: 0.0107 | 批次耗时: 11.57s
+2026-05-30 13:34:40 - DEBUG - train_joint.py:291 - 成功加载并处理图像：320.png | 尺寸: torch.Size([3, 512, 512])
+轮次 1 批次 39/368 | 进度 10.6% | 总损失: 0.6787 | 纹理损失: 0.0088 | 批次耗时: 11.08s
+2026-05-30 13:34:51 - DEBUG - train_joint.py:291 - 成功加载并处理图像：097.png | 尺寸: torch.Size([3, 512, 512])
+轮次 1 批次 40/368 | 进度 10.9% | 总损失: 0.7884 | 纹理损失: 0.0155 | 批次耗时: 10.57s
+2026-05-30 13:35:02 - DEBUG - train_joint.py:291 - 成功加载并处理图像：383.png | 尺寸: torch.Size([3, 512, 512])
+轮次 1 批次 41/368 | 进度 11.1% | 总损失: 0.6610 | 纹理损失: 0.0116 | 批次耗时: 10.24s
+2026-05-30 13:35:12 - DEBUG - train_joint.py:291 - 成功加载并处理图像：241.png | 尺寸: torch.Size([3, 512, 512])
+轮次 1 批次 42/368 | 进度 11.4% | 总损失: 0.7818 | 纹理损失: 0.0185 | 批次耗时: 10.70s
+2026-05-30 13:35:23 - DEBUG - train_joint.py:291 - 成功加载并处理图像：432.png | 尺寸: torch.Size([3, 512, 512])
+轮次 1 批次 43/368 | 进度 11.7% | 总损失: 0.6476 | 纹理损失: 0.0080 | 批次耗时: 10.98s
+2026-05-30 13:35:34 - DEBUG - train_joint.py:291 - 成功加载并处理图像：327.png | 尺寸: torch.Size([3, 512, 512])
+轮次 1 批次 44/368 | 进度 12.0% | 总损失: 0.5332 | 纹理损失: 0.0056 | 批次耗时: 11.68s
+2026-05-30 13:35:45 - DEBUG - train_joint.py:291 - 成功加载并处理图像：419.png | 尺寸: torch.Size([3, 512, 512])
+轮次 1 批次 45/368 | 进度 12.2% | 总损失: 0.5696 | 纹理损失: 0.0061 | 批次耗时: 11.80s
+2026-05-30 13:35:57 - DEBUG - train_joint.py:291 - 成功加载并处理图像：172.png | 尺寸: torch.Size([3, 512, 512])
+轮次 1 批次 46/368 | 进度 12.5% | 总损失: 0.8199 | 纹理损失: 0.0104 | 批次耗时: 14.22s
+2026-05-30 13:36:12 - DEBUG - train_joint.py:291 - 成功加载并处理图像：083.png | 尺寸: torch.Size([3, 512, 512])
+轮次 1 批次 47/368 | 进度 12.8% | 总损失: 0.5980 | 纹理损失: 0.0056 | 批次耗时: 12.42s
+2026-05-30 13:36:24 - DEBUG - train_joint.py:291 - 成功加载并处理图像：145.png | 尺寸: torch.Size([3, 512, 512])
+轮次 1 批次 48/368 | 进度 13.0% | 总损失: 0.5974 | 纹理损失: 0.0089 | 批次耗时: 10.97s
+2026-05-30 13:36:35 - DEBUG - train_joint.py:291 - 成功加载并处理图像：298.png | 尺寸: torch.Size([3, 512, 512])
+轮次 1 批次 49/368 | 进度 13.3% | 总损失: 0.7516 | 纹理损失: 0.0059 | 批次耗时: 10.24s
+2026-05-30 13:36:45 - DEBUG - train_joint.py:291 - 成功加载并处理图像：357.png | 尺寸: torch.Size([3, 512, 512])
+轮次 1 批次 50/368 | 进度 13.6% | 总损失: 0.5212 | 纹理损失: 0.0094 | 批次耗时: 10.53s
+2026-05-30 13:36:56 - DEBUG - train_joint.py:291 - 成功加载并处理图像：196.png | 尺寸: torch.Size([3, 512, 512])
+轮次 1 批次 51/368 | 进度 13.9% | 总损失: 0.6762 | 纹理损失: 0.0086 | 批次耗时: 11.02s
+2026-05-30 13:37:07 - DEBUG - train_joint.py:291 - 成功加载并处理图像：354.png | 尺寸: torch.Size([3, 512, 512])
+轮次 1 批次 52/368 | 进度 14.1% | 总损失: 0.5266 | 纹理损失: 0.0049 | 批次耗时: 10.24s
+2026-05-30 13:37:17 - DEBUG - train_joint.py:291 - 成功加载并处理图像：396.png | 尺寸: torch.Size([3, 512, 512])
+轮次 1 批次 53/368 | 进度 14.4% | 总损失: 0.3767 | 纹理损失: 0.0025 | 批次耗时: 10.34s
+2026-05-30 13:37:28 - DEBUG - train_joint.py:291 - 成功加载并处理图像：122.png | 尺寸: torch.Size([3, 512, 512])
+轮次 1 批次 54/368 | 进度 14.7% | 总损失: 0.4171 | 纹理损失: 0.0024 | 批次耗时: 10.97s
+2026-05-30 13:37:39 - DEBUG - train_joint.py:291 - 成功加载并处理图像：123.png | 尺寸: torch.Size([3, 512, 512])
+轮次 1 批次 55/368 | 进度 14.9% | 总损失: 0.5598 | 纹理损失: 0.0093 | 批次耗时: 11.23s
+2026-05-30 13:37:50 - DEBUG - train_joint.py:291 - 成功加载并处理图像：442.png | 尺寸: torch.Size([3, 512, 512])
+轮次 1 批次 56/368 | 进度 15.2% | 总损失: 0.4431 | 纹理损失: 0.0079 | 批次耗时: 11.84s
+2026-05-30 13:38:02 - DEBUG - train_joint.py:291 - 成功加载并处理图像：002.png | 尺寸: torch.Size([3, 512, 512])
+轮次 1 批次 57/368 | 进度 15.5% | 总损失: 0.5233 | 纹理损失: 0.0071 | 批次耗时: 11.69s
+2026-05-30 13:38:14 - DEBUG - train_joint.py:291 - 成功加载并处理图像：028.png | 尺寸: torch.Size([3, 512, 512])
+轮次 1 批次 58/368 | 进度 15.8% | 总损失: 0.3358 | 纹理损失: 0.0021 | 批次耗时: 11.28s
+2026-05-30 13:38:25 - DEBUG - train_joint.py:291 - 成功加载并处理图像：336.png | 尺寸: torch.Size([3, 512, 512])
+轮次 1 批次 59/368 | 进度 16.0% | 总损失: 0.4389 | 纹理损失: 0.0067 | 批次耗时: 11.18s
+2026-05-30 13:38:36 - DEBUG - train_joint.py:291 - 成功加载并处理图像：134.png | 尺寸: torch.Size([3, 512, 512])
+轮次 1 批次 60/368 | 进度 16.3% | 总损失: 0.4007 | 纹理损失: 0.0041 | 批次耗时: 12.30s
+2026-05-30 13:38:49 - DEBUG - train_joint.py:291 - 成功加载并处理图像：429.png | 尺寸: torch.Size([3, 512, 512])
+轮次 1 批次 61/368 | 进度 16.6% | 总损失: 0.3677 | 纹理损失: 0.0063 | 批次耗时: 11.10s
+2026-05-30 13:39:00 - DEBUG - train_joint.py:291 - 成功加载并处理图像：377.png | 尺寸: torch.Size([3, 512, 512])
+轮次 1 批次 62/368 | 进度 16.8% | 总损失: 0.5307 | 纹理损失: 0.0093 | 批次耗时: 10.52s
+2026-05-30 13:39:10 - DEBUG - train_joint.py:291 - 成功加载并处理图像：070.png | 尺寸: torch.Size([3, 512, 512])
+轮次 1 批次 63/368 | 进度 17.1% | 总损失: 0.4989 | 纹理损失: 0.0065 | 批次耗时: 11.82s
+2026-05-30 13:39:22 - DEBUG - train_joint.py:291 - 成功加载并处理图像：324.png | 尺寸: torch.Size([3, 512, 512])
+轮次 1 批次 64/368 | 进度 17.4% | 总损失: 0.3203 | 纹理损失: 0.0026 | 批次耗时: 11.81s
+2026-05-30 13:39:34 - DEBUG - train_joint.py:291 - 成功加载并处理图像：209.png | 尺寸: torch.Size([3, 512, 512])
+轮次 1 批次 65/368 | 进度 17.7% | 总损失: 0.3653 | 纹理损失: 0.0051 | 批次耗时: 12.82s
+2026-05-30 13:39:47 - DEBUG - train_joint.py:291 - 成功加载并处理图像：265.png | 尺寸: torch.Size([3, 512, 512])
+轮次 1 批次 66/368 | 进度 17.9% | 总损失: 0.3978 | 纹理损失: 0.0038 | 批次耗时: 12.12s
+2026-05-30 13:39:59 - DEBUG - train_joint.py:291 - 成功加载并处理图像：125.png | 尺寸: torch.Size([3, 512, 512])
+轮次 1 批次 67/368 | 进度 18.2% | 总损失: 0.3913 | 纹理损失: 0.0055 | 批次耗时: 10.74s
+2026-05-30 13:40:10 - DEBUG - train_joint.py:291 - 成功加载并处理图像：454.png | 尺寸: torch.Size([3, 512, 512])
+轮次 1 批次 68/368 | 进度 18.5% | 总损失: 0.4967 | 纹理损失: 0.0105 | 批次耗时: 11.08s
+2026-05-30 13:40:21 - DEBUG - train_joint.py:291 - 成功加载并处理图像：121.png | 尺寸: torch.Size([3, 512, 512])
+轮次 1 批次 69/368 | 进度 18.8% | 总损失: 0.2556 | 纹理损失: 0.0025 | 批次耗时: 11.76s
+2026-05-30 13:40:33 - DEBUG - train_joint.py:291 - 成功加载并处理图像：289.png | 尺寸: torch.Size([3, 512, 512])
+轮次 1 批次 70/368 | 进度 19.0% | 总损失: 0.4697 | 纹理损失: 0.0063 | 批次耗时: 11.04s
+2026-05-30 13:40:44 - DEBUG - train_joint.py:291 - 成功加载并处理图像：211.png | 尺寸: torch.Size([3, 512, 512])
+轮次 1 批次 71/368 | 进度 19.3% | 总损失: 0.4315 | 纹理损失: 0.0053 | 批次耗时: 11.70s
+2026-05-30 13:40:56 - DEBUG - train_joint.py:291 - 成功加载并处理图像：152.png | 尺寸: torch.Size([3, 512, 512])
+轮次 1 批次 72/368 | 进度 19.6% | 总损失: 0.3052 | 纹理损失: 0.0027 | 批次耗时: 12.35s
+2026-05-30 13:41:08 - DEBUG - train_joint.py:291 - 成功加载并处理图像：077.png | 尺寸: torch.Size([3, 512, 512])
+轮次 1 批次 73/368 | 进度 19.8% | 总损失: 0.2954 | 纹理损失: 0.0037 | 批次耗时: 13.49s
+2026-05-30 13:41:22 - DEBUG - train_joint.py:291 - 成功加载并处理图像：240.png | 尺寸: torch.Size([3, 512, 512])
+轮次 1 批次 74/368 | 进度 20.1% | 总损失: 0.3920 | 纹理损失: 0.0030 | 批次耗时: 14.16s
+2026-05-30 13:41:36 - DEBUG - train_joint.py:291 - 成功加载并处理图像：278.png | 尺寸: torch.Size([3, 512, 512])
+轮次 1 批次 75/368 | 进度 20.4% | 总损失: 0.5327 | 纹理损失: 0.0136 | 批次耗时: 15.76s
+2026-05-30 13:41:52 - DEBUG - train_joint.py:291 - 成功加载并处理图像：033.png | 尺寸: torch.Size([3, 512, 512])
+轮次 1 批次 76/368 | 进度 20.7% | 总损失: 0.3430 | 纹理损失: 0.0039 | 批次耗时: 13.22s
+2026-05-30 13:42:05 - DEBUG - train_joint.py:291 - 成功加载并处理图像：078.png | 尺寸: torch.Size([3, 512, 512])
+轮次 1 批次 77/368 | 进度 20.9% | 总损失: 0.3716 | 纹理损失: 0.0074 | 批次耗时: 12.25s
+2026-05-30 13:42:17 - DEBUG - train_joint.py:291 - 成功加载并处理图像：051.png | 尺寸: torch.Size([3, 512, 512])
+轮次 1 批次 78/368 | 进度 21.2% | 总损失: 0.4391 | 纹理损失: 0.0076 | 批次耗时: 17.23s
+2026-05-30 13:42:34 - DEBUG - train_joint.py:291 - 成功加载并处理图像：027.png | 尺寸: torch.Size([3, 512, 512])
+轮次 1 批次 79/368 | 进度 21.5% | 总损失: 0.3425 | 纹理损失: 0.0049 | 批次耗时: 16.20s
+2026-05-30 13:42:51 - DEBUG - train_joint.py:291 - 成功加载并处理图像：234.png | 尺寸: torch.Size([3, 512, 512])
+轮次 1 批次 80/368 | 进度 21.7% | 总损失: 0.3451 | 纹理损失: 0.0034 | 批次耗时: 11.84s
+2026-05-30 13:43:03 - DEBUG - train_joint.py:291 - 成功加载并处理图像：422.png | 尺寸: torch.Size([3, 512, 512])
+轮次 1 批次 81/368 | 进度 22.0% | 总损失: 0.3848 | 纹理损失: 0.0020 | 批次耗时: 10.49s
+2026-05-30 13:43:13 - DEBUG - train_joint.py:291 - 成功加载并处理图像：460.png | 尺寸: torch.Size([3, 512, 512])
+轮次 1 批次 82/368 | 进度 22.3% | 总损失: 0.4329 | 纹理损失: 0.0060 | 批次耗时: 11.02s
+2026-05-30 13:43:24 - DEBUG - train_joint.py:291 - 成功加载并处理图像：130.png | 尺寸: torch.Size([3, 512, 512])
+轮次 1 批次 83/368 | 进度 22.6% | 总损失: 0.3056 | 纹理损失: 0.0055 | 批次耗时: 12.39s
+2026-05-30 13:43:37 - DEBUG - train_joint.py:291 - 成功加载并处理图像：381.png | 尺寸: torch.Size([3, 512, 512])
+轮次 1 批次 84/368 | 进度 22.8% | 总损失: 0.5374 | 纹理损失: 0.0044 | 批次耗时: 12.83s
+2026-05-30 13:43:50 - DEBUG - train_joint.py:291 - 成功加载并处理图像：201.png | 尺寸: torch.Size([3, 512, 512])
+轮次 1 批次 85/368 | 进度 23.1% | 总损失: 0.7850 | 纹理损失: 0.0118 | 批次耗时: 11.21s
+2026-05-30 13:44:01 - DEBUG - train_joint.py:291 - 成功加载并处理图像：142.png | 尺寸: torch.Size([3, 512, 512])
+轮次 1 批次 86/368 | 进度 23.4% | 总损失: 0.4630 | 纹理损失: 0.0109 | 批次耗时: 10.94s
+2026-05-30 13:44:12 - DEBUG - train_joint.py:291 - 成功加载并处理图像：179.png | 尺寸: torch.Size([3, 512, 512])
+轮次 1 批次 87/368 | 进度 23.6% | 总损失: 0.3201 | 纹理损失: 0.0037 | 批次耗时: 11.28s
+2026-05-30 13:44:23 - DEBUG - train_joint.py:291 - 成功加载并处理图像：421.png | 尺寸: torch.Size([3, 512, 512])
+2026-05-30 13:44:27 - INFO - train_joint.py:754 - 
+⚠️ 检测到用户中断，正在保存当前训练状态...
+
+⚠️ 检测到用户中断，正在保存当前训练状态...
+2026-05-30 13:44:28 - INFO - train_joint.py:770 - 💾 已保存中断状态到：E:\OldPhotoRestoration_GAN\weights\joint_model_interrupted.pth
+💾 已保存中断状态到：E:\OldPhotoRestoration_GAN\weights\joint_model_interrupted.pth
+2026-05-30 13:44:28 - INFO - train_joint.py:772 - 💡 下次运行时会自动加载 _interrupted.pth 继续训练（需要把文件名改回 joint_model.pth）
+💡 下次运行时会自动加载 _interrupted.pth 继续训练（需要把文件名改回 joint_model.pth）

@@ -1,0 +1,73 @@
+2026-05-31 09:33:58 - INFO - train_joint.py:504 - ============================================================
+2026-05-31 09:33:58 - INFO - train_joint.py:504 - 🚀 双阶段联合修复网络训练启动
+2026-05-31 09:33:58 - INFO - train_joint.py:504 - 🖥️  训练设备: cpu
+2026-05-31 09:33:58 - INFO - train_joint.py:504 - 📂 训练数据路径: E:\OldPhotoRestoration_GAN\data\inputs_processed
+2026-05-31 09:33:58 - INFO - train_joint.py:504 - 💾 模型保存路径: E:\OldPhotoRestoration_GAN\weights\joint_model.pth
+2026-05-31 09:33:58 - INFO - train_joint.py:504 - ⚙️  训练超参数 | 批次大小: 1 | 轮数: 35 | 学习率: 0.0001 | 图像尺寸: 512
+2026-05-31 09:33:58 - INFO - train_joint.py:504 - 📏 梯度裁剪阈值: 1.0 | 早停耐心值: 20
+2026-05-31 09:33:58 - INFO - train_joint.py:504 - ============================================================
+2026-05-31 09:33:58 - WARNING - train_joint.py:521 - ⚠️ CUDA不可用，使用CPU训练（训练速度会显著变慢）
+2026-05-31 09:33:58 - INFO - train_joint.py:533 - ✅ 数据预处理管道初始化完成
+2026-05-31 09:33:58 - INFO - train_joint.py:538 - 数据集分割完成 | 训练集: 912 | 验证集: 229
+2026-05-31 09:33:58 - INFO - train_joint.py:242 - 数据集初始化完成：共加载 912 张有效图像
+2026-05-31 09:33:58 - INFO - train_joint.py:242 - 数据集初始化完成：共加载 229 张有效图像
+2026-05-31 09:33:58 - INFO - train_joint.py:556 - ✅ 数据加载器初始化完成 | 训练集: 912 (912 batches) | 验证集: 229 (229 batches) | 工作线程数: 0
+2026-05-31 09:33:59 - INFO - train_joint.py:584 - ✅ 模型初始化完成
+2026-05-31 09:33:59 - INFO - train_joint.py:589 - 📊 模型参数统计 | 总参数: 3.93M | 可训练参数: 3.93M
+2026-05-31 09:34:02 - INFO - train_joint.py:614 - ✅ 损失函数、优化器和学习率调度器初始化完成
+2026-05-31 09:34:02 - INFO - train_joint.py:663 - 📌 未检测到现有checkpoint，从头开始训练
+2026-05-31 09:34:02 - INFO - train_joint.py:358 - 开始训练轮次 1/35 | 设备: cpu
+2026-05-31 09:34:02 - DEBUG - train_joint.py:292 - 成功加载并处理图像：051.png | 尺寸: torch.Size([3, 512, 512])
+2026-05-31 09:34:16 - DEBUG - train_joint.py:292 - 成功加载并处理图像：465.png | 尺寸: torch.Size([3, 512, 512])
+2026-05-31 09:34:29 - DEBUG - train_joint.py:292 - 成功加载并处理图像：476.png | 尺寸: torch.Size([3, 512, 512])
+2026-05-31 09:34:44 - DEBUG - train_joint.py:292 - 成功加载并处理图像：194.png | 尺寸: torch.Size([3, 512, 512])
+2026-05-31 09:34:57 - DEBUG - train_joint.py:292 - 成功加载并处理图像：074.png | 尺寸: torch.Size([3, 512, 512])
+2026-05-31 09:35:11 - DEBUG - train_joint.py:292 - 成功加载并处理图像：302.png | 尺寸: torch.Size([3, 512, 512])
+2026-05-31 09:35:25 - DEBUG - train_joint.py:292 - 成功加载并处理图像：867.png | 尺寸: torch.Size([3, 512, 512])
+2026-05-31 09:35:38 - DEBUG - train_joint.py:292 - 成功加载并处理图像：512.png | 尺寸: torch.Size([3, 512, 512])
+2026-05-31 09:35:52 - DEBUG - train_joint.py:292 - 成功加载并处理图像：448.png | 尺寸: torch.Size([3, 512, 512])
+2026-05-31 09:36:06 - DEBUG - train_joint.py:292 - 成功加载并处理图像：969.png | 尺寸: torch.Size([3, 512, 512])
+2026-05-31 09:36:19 - DEBUG - train_joint.py:292 - 成功加载并处理图像：092.png | 尺寸: torch.Size([3, 512, 512])
+2026-05-31 09:36:32 - DEBUG - train_joint.py:292 - 成功加载并处理图像：116.png | 尺寸: torch.Size([3, 512, 512])
+2026-05-31 09:36:46 - DEBUG - train_joint.py:292 - 成功加载并处理图像：825.png | 尺寸: torch.Size([3, 512, 512])
+2026-05-31 09:37:00 - DEBUG - train_joint.py:292 - 成功加载并处理图像：1044.png | 尺寸: torch.Size([3, 512, 512])
+2026-05-31 09:37:13 - DEBUG - train_joint.py:292 - 成功加载并处理图像：309.png | 尺寸: torch.Size([3, 512, 512])
+2026-05-31 09:37:27 - DEBUG - train_joint.py:292 - 成功加载并处理图像：910.png | 尺寸: torch.Size([3, 512, 512])
+2026-05-31 09:37:40 - DEBUG - train_joint.py:292 - 成功加载并处理图像：514.png | 尺寸: torch.Size([3, 512, 512])
+2026-05-31 09:37:55 - DEBUG - train_joint.py:292 - 成功加载并处理图像：346.png | 尺寸: torch.Size([3, 512, 512])
+2026-05-31 09:38:08 - DEBUG - train_joint.py:292 - 成功加载并处理图像：1131.png | 尺寸: torch.Size([3, 512, 512])
+2026-05-31 09:38:22 - DEBUG - train_joint.py:292 - 成功加载并处理图像：018.png | 尺寸: torch.Size([3, 512, 512])
+2026-05-31 09:38:36 - DEBUG - train_joint.py:292 - 成功加载并处理图像：832.png | 尺寸: torch.Size([3, 512, 512])
+2026-05-31 09:38:49 - DEBUG - train_joint.py:292 - 成功加载并处理图像：703.png | 尺寸: torch.Size([3, 512, 512])
+2026-05-31 09:39:03 - DEBUG - train_joint.py:292 - 成功加载并处理图像：838.png | 尺寸: torch.Size([3, 512, 512])
+2026-05-31 09:39:17 - DEBUG - train_joint.py:292 - 成功加载并处理图像：620.png | 尺寸: torch.Size([3, 512, 512])
+2026-05-31 09:39:32 - DEBUG - train_joint.py:292 - 成功加载并处理图像：231.png | 尺寸: torch.Size([3, 512, 512])
+2026-05-31 09:39:48 - DEBUG - train_joint.py:292 - 成功加载并处理图像：039.png | 尺寸: torch.Size([3, 512, 512])
+2026-05-31 09:40:02 - DEBUG - train_joint.py:292 - 成功加载并处理图像：578.png | 尺寸: torch.Size([3, 512, 512])
+2026-05-31 09:40:17 - DEBUG - train_joint.py:292 - 成功加载并处理图像：139.png | 尺寸: torch.Size([3, 512, 512])
+2026-05-31 09:40:31 - DEBUG - train_joint.py:292 - 成功加载并处理图像：104.png | 尺寸: torch.Size([3, 512, 512])
+2026-05-31 09:40:45 - DEBUG - train_joint.py:292 - 成功加载并处理图像：1030.png | 尺寸: torch.Size([3, 512, 512])
+2026-05-31 09:40:58 - DEBUG - train_joint.py:292 - 成功加载并处理图像：203.png | 尺寸: torch.Size([3, 512, 512])
+2026-05-31 09:41:12 - DEBUG - train_joint.py:292 - 成功加载并处理图像：084.png | 尺寸: torch.Size([3, 512, 512])
+2026-05-31 09:41:25 - DEBUG - train_joint.py:292 - 成功加载并处理图像：430.png | 尺寸: torch.Size([3, 512, 512])
+2026-05-31 09:41:39 - DEBUG - train_joint.py:292 - 成功加载并处理图像：1067.png | 尺寸: torch.Size([3, 512, 512])
+2026-05-31 09:41:52 - DEBUG - train_joint.py:292 - 成功加载并处理图像：507.png | 尺寸: torch.Size([3, 512, 512])
+2026-05-31 09:42:07 - DEBUG - train_joint.py:292 - 成功加载并处理图像：1139.png | 尺寸: torch.Size([3, 512, 512])
+2026-05-31 09:42:22 - DEBUG - train_joint.py:292 - 成功加载并处理图像：383.png | 尺寸: torch.Size([3, 512, 512])
+2026-05-31 09:42:37 - DEBUG - train_joint.py:292 - 成功加载并处理图像：470.png | 尺寸: torch.Size([3, 512, 512])
+2026-05-31 09:42:57 - DEBUG - train_joint.py:292 - 成功加载并处理图像：537.png | 尺寸: torch.Size([3, 512, 512])
+2026-05-31 09:43:17 - DEBUG - train_joint.py:292 - 成功加载并处理图像：005.png | 尺寸: torch.Size([3, 512, 512])
+2026-05-31 09:43:38 - DEBUG - train_joint.py:292 - 成功加载并处理图像：811.png | 尺寸: torch.Size([3, 512, 512])
+2026-05-31 09:43:54 - DEBUG - train_joint.py:292 - 成功加载并处理图像：063.png | 尺寸: torch.Size([3, 512, 512])
+2026-05-31 09:44:10 - DEBUG - train_joint.py:292 - 成功加载并处理图像：1037.png | 尺寸: torch.Size([3, 512, 512])
+2026-05-31 09:44:26 - DEBUG - train_joint.py:292 - 成功加载并处理图像：926.png | 尺寸: torch.Size([3, 512, 512])
+2026-05-31 09:44:41 - DEBUG - train_joint.py:292 - 成功加载并处理图像：607.png | 尺寸: torch.Size([3, 512, 512])
+2026-05-31 09:44:58 - DEBUG - train_joint.py:292 - 成功加载并处理图像：1101.png | 尺寸: torch.Size([3, 512, 512])
+2026-05-31 09:45:12 - DEBUG - train_joint.py:292 - 成功加载并处理图像：065.png | 尺寸: torch.Size([3, 512, 512])
+2026-05-31 09:45:24 - DEBUG - train_joint.py:292 - 成功加载并处理图像：515.png | 尺寸: torch.Size([3, 512, 512])
+2026-05-31 09:45:37 - DEBUG - train_joint.py:292 - 成功加载并处理图像：1011.png | 尺寸: torch.Size([3, 512, 512])
+2026-05-31 09:45:52 - DEBUG - train_joint.py:292 - 成功加载并处理图像：553.png | 尺寸: torch.Size([3, 512, 512])
+2026-05-31 09:46:06 - INFO - train_joint.py:755 - 
+⚠️ 检测到用户中断，正在保存当前训练状态...
+2026-05-31 09:46:06 - INFO - train_joint.py:771 - 💾 已保存中断状态到：E:\OldPhotoRestoration_GAN\weights\joint_model_interrupted.pth
+2026-05-31 09:46:06 - INFO - train_joint.py:773 - 💡 下次运行时会自动加载 _interrupted.pth 继续训练（需要把文件名改回 joint_model.pth）

@@ -1,0 +1,57 @@
+2026-05-30 13:04:43 - INFO - train_joint.py:346 - ============================================================
+2026-05-30 13:04:43 - INFO - train_joint.py:346 - 🚀 双阶段联合修复网络训练启动
+2026-05-30 13:04:43 - INFO - train_joint.py:346 - 🖥️  训练设备: cpu
+2026-05-30 13:04:43 - INFO - train_joint.py:346 - 📂 训练数据路径: E:\OldPhotoRestoration_GAN\data\inputs_processed
+2026-05-30 13:04:43 - INFO - train_joint.py:346 - 💾 模型保存路径: E:\OldPhotoRestoration_GAN\weights\joint_model.pth
+2026-05-30 13:04:43 - INFO - train_joint.py:346 - ⚙️  训练超参数 | 批次大小: 1 | 轮数: 35 | 学习率: 0.0001 | 图像尺寸: 512
+2026-05-30 13:04:43 - INFO - train_joint.py:346 - 📏 梯度裁剪阈值: 1.0 | 早停耐心值: 10
+2026-05-30 13:04:43 - INFO - train_joint.py:346 - ============================================================
+2026-05-30 13:04:43 - WARNING - train_joint.py:362 - ⚠️ CUDA不可用，使用CPU训练（训练速度会显著变慢）
+2026-05-30 13:04:43 - INFO - train_joint.py:370 - ✅ 数据预处理管道初始化完成
+2026-05-30 13:04:43 - INFO - train_joint.py:374 - 数据集分割完成 | 训练集: 368 | 验证集: 93
+2026-05-30 13:04:43 - INFO - train_joint.py:159 - 数据集初始化完成：共加载 368 张有效图像
+2026-05-30 13:04:43 - INFO - train_joint.py:159 - 数据集初始化完成：共加载 93 张有效图像
+2026-05-30 13:04:43 - INFO - train_joint.py:389 - ✅ 数据加载器初始化完成 | 训练集: 368 (368 batches) | 验证集: 93 (93 batches) | 工作线程数: 0
+2026-05-30 13:04:43 - INFO - train_joint.py:410 - ✅ 模型初始化完成
+2026-05-30 13:04:43 - INFO - train_joint.py:415 - 📊 模型参数统计 | 总参数: 3.93M | 可训练参数: 3.93M
+2026-05-30 13:04:48 - INFO - train_joint.py:429 - ✅ 损失函数、优化器和学习率调度器初始化完成
+2026-05-30 13:04:48 - ERROR - train_joint.py:474 - ⚠️ 加载 checkpoint 失败：Error(s) in loading state_dict for JointRestorationNet:
+	Missing key(s) in state_dict: "degradation_detector.enc3.weight", "degradation_detector.enc3.bias", "degradation_detector.cbam3.mlp.0.weight", "degradation_detector.cbam3.mlp.0.bias", "degradation_detector.cbam3.mlp.2.weight", "degradation_detector.cbam3.mlp.2.bias", "degradation_detector.cbam3.conv.weight", "degradation_detector.enc4.weight", "degradation_detector.enc4.bias", "degradation_detector.bn4.weight", "degradation_detector.bn4.bias", "degradation_detector.bn4.running_mean", "degradation_detector.bn4.running_var", "degradation_detector.cbam4.mlp.0.weight", "degradation_detector.cbam4.mlp.0.bias", "degradation_detector.cbam4.mlp.2.weight", "degradation_detector.cbam4.mlp.2.bias", "degradation_detector.cbam4.conv.weight", "degradation_detector.up4.weight", "degradation_detector.up4.bias", "degradation_detector.dec4.weight", "degradation_detector.dec4.bias", "degradation_detector.bn5.weight", "degradation_detector.bn5.bias", "degradation_detector.bn5.running_mean", "degradation_detector.bn5.running_var", "degradation_detector.up3.weight", "degradation_detector.up3.bias", "degradation_detector.dec3.weight", "degradation_detector.dec3.bias", "degradation_detector.bn6.weight", "degradation_detector.bn6.bias", "degradation_detector.bn6.running_mean", "degradation_detector.bn6.running_var", "degradation_detector.bn7.weight", "degradation_detector.bn7.bias", "degradation_detector.bn7.running_mean", "degradation_detector.bn7.running_var", "degradation_detector.final.weight", "degradation_detector.final.bias", "restorer.body.6.weight", "restorer.body.6.bias", "restorer.body.8.weight", "restorer.body.8.bias". 
+	Unexpected key(s) in state_dict: "degradation_detector.up1.weight", "degradation_detector.up1.bias", "degradation_detector.dec1.weight", "degradation_detector.dec1.bias". 
+	size mismatch for degradation_detector.bn3.weight: copying a param with shape torch.Size([64]) from checkpoint, the shape in current model is torch.Size([256]).
+	size mismatch for degradation_detector.bn3.bias: copying a param with shape torch.Size([64]) from checkpoint, the shape in current model is torch.Size([256]).
+	size mismatch for degradation_detector.bn3.running_mean: copying a param with shape torch.Size([64]) from checkpoint, the shape in current model is torch.Size([256]).
+	size mismatch for degradation_detector.bn3.running_var: copying a param with shape torch.Size([64]) from checkpoint, the shape in current model is torch.Size([256]).
+	size mismatch for degradation_detector.up2.weight: copying a param with shape torch.Size([32, 64, 3, 3]) from checkpoint, the shape in current model is torch.Size([128, 64, 2, 2]).
+	size mismatch for degradation_detector.up2.bias: copying a param with shape torch.Size([32]) from checkpoint, the shape in current model is torch.Size([64]).
+	size mismatch for degradation_detector.dec2.weight: copying a param with shape torch.Size([1, 32, 3, 3]) from checkpoint, the shape in current model is torch.Size([64, 128, 3, 3]).
+	size mismatch for degradation_detector.dec2.bias: copying a param with shape torch.Size([1]) from checkpoint, the shape in current model is torch.Size([64]).
+	size mismatch for restorer.body.4.weight: copying a param with shape torch.Size([3, 64, 3, 3]) from checkpoint, the shape in current model is torch.Size([64, 64, 3, 3]).
+	size mismatch for restorer.body.4.bias: copying a param with shape torch.Size([3]) from checkpoint, the shape in current model is torch.Size([64]).
+Traceback (most recent call last):
+  File "c:\Users\朱建军\.openclaw-autoclaw\workspace\OldPhotoRestoration_fixed\train_joint.py", line 449, in run_train
+    model.load_state_dict(ckpt['model_state'])
+  File "C:\Users\朱建军\AppData\Local\Programs\Python\Python312\Lib\site-packages\torch\nn\modules\module.py", line 2638, in load_state_dict
+    raise RuntimeError(
+RuntimeError: Error(s) in loading state_dict for JointRestorationNet:
+	Missing key(s) in state_dict: "degradation_detector.enc3.weight", "degradation_detector.enc3.bias", "degradation_detector.cbam3.mlp.0.weight", "degradation_detector.cbam3.mlp.0.bias", "degradation_detector.cbam3.mlp.2.weight", "degradation_detector.cbam3.mlp.2.bias", "degradation_detector.cbam3.conv.weight", "degradation_detector.enc4.weight", "degradation_detector.enc4.bias", "degradation_detector.bn4.weight", "degradation_detector.bn4.bias", "degradation_detector.bn4.running_mean", "degradation_detector.bn4.running_var", "degradation_detector.cbam4.mlp.0.weight", "degradation_detector.cbam4.mlp.0.bias", "degradation_detector.cbam4.mlp.2.weight", "degradation_detector.cbam4.mlp.2.bias", "degradation_detector.cbam4.conv.weight", "degradation_detector.up4.weight", "degradation_detector.up4.bias", "degradation_detector.dec4.weight", "degradation_detector.dec4.bias", "degradation_detector.bn5.weight", "degradation_detector.bn5.bias", "degradation_detector.bn5.running_mean", "degradation_detector.bn5.running_var", "degradation_detector.up3.weight", "degradation_detector.up3.bias", "degradation_detector.dec3.weight", "degradation_detector.dec3.bias", "degradation_detector.bn6.weight", "degradation_detector.bn6.bias", "degradation_detector.bn6.running_mean", "degradation_detector.bn6.running_var", "degradation_detector.bn7.weight", "degradation_detector.bn7.bias", "degradation_detector.bn7.running_mean", "degradation_detector.bn7.running_var", "degradation_detector.final.weight", "degradation_detector.final.bias", "restorer.body.6.weight", "restorer.body.6.bias", "restorer.body.8.weight", "restorer.body.8.bias". 
+	Unexpected key(s) in state_dict: "degradation_detector.up1.weight", "degradation_detector.up1.bias", "degradation_detector.dec1.weight", "degradation_detector.dec1.bias". 
+	size mismatch for degradation_detector.bn3.weight: copying a param with shape torch.Size([64]) from checkpoint, the shape in current model is torch.Size([256]).
+	size mismatch for degradation_detector.bn3.bias: copying a param with shape torch.Size([64]) from checkpoint, the shape in current model is torch.Size([256]).
+	size mismatch for degradation_detector.bn3.running_mean: copying a param with shape torch.Size([64]) from checkpoint, the shape in current model is torch.Size([256]).
+	size mismatch for degradation_detector.bn3.running_var: copying a param with shape torch.Size([64]) from checkpoint, the shape in current model is torch.Size([256]).
+	size mismatch for degradation_detector.up2.weight: copying a param with shape torch.Size([32, 64, 3, 3]) from checkpoint, the shape in current model is torch.Size([128, 64, 2, 2]).
+	size mismatch for degradation_detector.up2.bias: copying a param with shape torch.Size([32]) from checkpoint, the shape in current model is torch.Size([64]).
+	size mismatch for degradation_detector.dec2.weight: copying a param with shape torch.Size([1, 32, 3, 3]) from checkpoint, the shape in current model is torch.Size([64, 128, 3, 3]).
+	size mismatch for degradation_detector.dec2.bias: copying a param with shape torch.Size([1]) from checkpoint, the shape in current model is torch.Size([64]).
+	size mismatch for restorer.body.4.weight: copying a param with shape torch.Size([3, 64, 3, 3]) from checkpoint, the shape in current model is torch.Size([64, 64, 3, 3]).
+	size mismatch for restorer.body.4.bias: copying a param with shape torch.Size([3]) from checkpoint, the shape in current model is torch.Size([64]).
+2026-05-30 13:04:48 - INFO - train_joint.py:236 - 开始训练轮次 1/35 | 设备: cpu
+2026-05-30 13:04:48 - DEBUG - train_joint.py:196 - 成功加载并处理图像：387.png | 尺寸: torch.Size([3, 512, 512])
+2026-05-30 13:05:05 - DEBUG - train_joint.py:196 - 成功加载并处理图像：319.png | 尺寸: torch.Size([3, 512, 512])
+2026-05-30 13:05:19 - DEBUG - train_joint.py:196 - 成功加载并处理图像：188.png | 尺寸: torch.Size([3, 512, 512])
+2026-05-30 13:05:32 - DEBUG - train_joint.py:196 - 成功加载并处理图像：419.png | 尺寸: torch.Size([3, 512, 512])
+2026-05-30 13:05:46 - DEBUG - train_joint.py:196 - 成功加载并处理图像：051.png | 尺寸: torch.Size([3, 512, 512])
+2026-05-30 13:06:00 - INFO - train_joint.py:544 - 
+⚠️ 检测到用户中断，正在保存当前训练状态...
+2026-05-30 13:06:00 - INFO - train_joint.py:559 - 💾 已保存中断状态到：E:\OldPhotoRestoration_GAN\weights\joint_model_interrupted.pth

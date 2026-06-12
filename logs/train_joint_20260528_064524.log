@@ -1,0 +1,35 @@
+2026-05-28 06:45:24 - INFO - train_joint.py:299 - ============================================================
+2026-05-28 06:45:24 - INFO - train_joint.py:299 - 🚀 双阶段联合修复网络训练启动
+2026-05-28 06:45:24 - INFO - train_joint.py:299 - 🖥️  训练设备: cpu
+2026-05-28 06:45:24 - INFO - train_joint.py:299 - 📂 训练数据路径: E:\OldPhotoRestoration_GAN\data\inputs_processed
+2026-05-28 06:45:24 - INFO - train_joint.py:299 - 💾 模型保存路径: E:\OldPhotoRestoration_GAN\weights\joint_model.pth
+2026-05-28 06:45:24 - INFO - train_joint.py:299 - ⚙️  训练超参数 | 批次大小: 1 | 轮数: 35 | 学习率: 0.0001 | 图像尺寸: 512
+2026-05-28 06:45:24 - INFO - train_joint.py:299 - 📏 梯度裁剪阈值: 1.0 | 早停耐心值: 10
+2026-05-28 06:45:24 - INFO - train_joint.py:299 - ============================================================
+2026-05-28 06:45:24 - WARNING - train_joint.py:315 - ⚠️ CUDA不可用，使用CPU训练（训练速度会显著变慢）
+2026-05-28 06:45:24 - INFO - train_joint.py:323 - ✅ 数据预处理管道初始化完成
+2026-05-28 06:45:24 - INFO - train_joint.py:154 - 数据集初始化完成：共加载 203 张有效图像
+2026-05-28 06:45:24 - INFO - train_joint.py:332 - ✅ 数据加载器初始化完成 | 数据集大小: 203 | 批次总数: 203 | 工作线程数: 0
+2026-05-28 06:45:24 - INFO - train_joint.py:353 - ✅ 模型初始化完成
+2026-05-28 06:45:24 - INFO - train_joint.py:358 - 📊 模型参数统计 | 总参数: 0.24M | 可训练参数: 0.24M
+2026-05-28 06:45:27 - INFO - train_joint.py:371 - ✅ 损失函数和优化器初始化完成
+2026-05-28 06:45:27 - INFO - train_joint.py:403 - 🔁 从 checkpoint 恢复：epoch=16, best_loss=0.1524, early_stop_counter=0
+2026-05-28 06:45:27 - INFO - train_joint.py:212 - 开始训练轮次 17/35 | 设备: cpu
+2026-05-28 06:45:27 - DEBUG - train_joint.py:191 - 成功加载并处理图像：171.png | 尺寸: torch.Size([3, 512, 512])
+2026-05-28 06:45:37 - DEBUG - train_joint.py:191 - 成功加载并处理图像：090.png | 尺寸: torch.Size([3, 512, 512])
+2026-05-28 06:45:46 - DEBUG - train_joint.py:191 - 成功加载并处理图像：139.png | 尺寸: torch.Size([3, 512, 512])
+2026-05-28 06:45:56 - DEBUG - train_joint.py:191 - 成功加载并处理图像：060.png | 尺寸: torch.Size([3, 512, 512])
+2026-05-28 06:46:05 - DEBUG - train_joint.py:191 - 成功加载并处理图像：101.png | 尺寸: torch.Size([3, 512, 512])
+2026-05-28 06:46:14 - DEBUG - train_joint.py:191 - 成功加载并处理图像：169.png | 尺寸: torch.Size([3, 512, 512])
+2026-05-28 06:46:22 - DEBUG - train_joint.py:191 - 成功加载并处理图像：203.png | 尺寸: torch.Size([3, 512, 512])
+2026-05-28 06:46:32 - DEBUG - train_joint.py:191 - 成功加载并处理图像：070.png | 尺寸: torch.Size([3, 512, 512])
+2026-05-28 06:46:42 - DEBUG - train_joint.py:191 - 成功加载并处理图像：050.png | 尺寸: torch.Size([3, 512, 512])
+2026-05-28 06:46:52 - DEBUG - train_joint.py:191 - 成功加载并处理图像：147.png | 尺寸: torch.Size([3, 512, 512])
+2026-05-28 06:47:02 - DEBUG - train_joint.py:191 - 成功加载并处理图像：067.png | 尺寸: torch.Size([3, 512, 512])
+2026-05-28 06:47:11 - DEBUG - train_joint.py:191 - 成功加载并处理图像：172.png | 尺寸: torch.Size([3, 512, 512])
+2026-05-28 06:47:21 - DEBUG - train_joint.py:191 - 成功加载并处理图像：112.png | 尺寸: torch.Size([3, 512, 512])
+2026-05-28 06:47:30 - DEBUG - train_joint.py:191 - 成功加载并处理图像：080.png | 尺寸: torch.Size([3, 512, 512])
+2026-05-28 06:47:40 - DEBUG - train_joint.py:191 - 成功加载并处理图像：191.png | 尺寸: torch.Size([3, 512, 512])
+2026-05-28 06:47:50 - INFO - train_joint.py:478 - 
+⚠️ 检测到用户中断，正在保存当前训练状态...
+2026-05-28 06:47:50 - INFO - train_joint.py:493 - 💾 已保存中断状态到：E:\OldPhotoRestoration_GAN\weights\joint_model_interrupted.pth
